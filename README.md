@@ -1,7 +1,12 @@
 # mocktide 🌊
 A configurable mock server for testing network clients.
 
-**This is a working in progress!**
+> [!IMPORTANT]
+> **This repository is archived.** mocktide continues as
+> [sparring](https://github.com/cauabernardino/sparring): the same engine, with a
+> new scenario format, one port per scenario, readable failure diffs, JUnit
+> output, a Python package (sync and async) and FIX support on the way.
+> Scenarios move over with small changes: see sparring's `examples/`.
 
 Main workflow:
 - Create a mapping file (example in [Mapping File](#mapping-file))
